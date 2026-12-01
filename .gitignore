@@ -1,4 +1,5 @@
 .chat/
 *.pyc
 __pycache__/
-skills/.system/CLAUDE.md
+skills/.system/
+CLAUDE.md
