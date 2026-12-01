@@ -5,7 +5,7 @@ description: Create or update a repo dashboard artifact with a changelog of majo
 
 # Repo dashboard
 
-A single-page dashboard for a repo, published as a Claude artifact and saved in the repo (default `docs/dashboard/`). Its core is an **Updates** changelog of major features.
+A single-page dashboard for a repo, published as a Claude artifact and saved in the repo (default `docs/repo_overview/`, not `dashboard/`, so it is not confused with dashboards in the product itself). Its core is an **Updates** changelog of major features.
 
 ## Create
 
